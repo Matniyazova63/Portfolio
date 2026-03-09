@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | 8-sinf dasturchisi</title>
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div class="preloader">
+        <div class="loader">
+            <div class="circle"></div>
+            <div class="circle"></div>
+            <div class="circle"></div>
+            <div class="circle"></div>
+        </div>
+        <p class="loading-text">Loading...</p>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-code"></i> PORTFOLIO
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Bosh Sahifa</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">Men haqimda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#favorites">Sevimli Fanlar</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#favorit"> Maqsadim</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Ko'nikmalar</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#games">O'yinlar</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Aloqa</a></li>
+                </ul>
+                <button class="btn-theme" onclick="toggleTheme()">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 id="mainTitle" class="hero-title">Salom, men <span class="highlight">Yosh Dasturchi</span></h1>
+                    <p id="mainSubtitle" class="hero-subtitle">HTML, CSS, JavaScript, Bootstrap va Tailwind bilan ishlayman</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-glow" onclick="showFireworks()">
+                            <i class="fas fa-fire"></i>  Effekt
+                        </button>
+                        <button id="magicButton" class="btn btn-outline" onclick="toggleMagicEffect()">
+                            <i class="fas fa-magic"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-container">
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Dasturchi" class="main-img">
+                        <div class="floating-elements">
+                            <span class="float-1"><i class="fab fa-html5"></i></span>
+                            <span class="float-2"><i class="fab fa-css3-alt"></i></span>
+                            <span class="float-3"><i class="fab fa-js"></i></span>
+                            <span class="float-4"><i class="fab fa-bootstrap"></i></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="particles" id="particles-js"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">Men haqimda</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <h3>O'quvchi</h3>
+                    <p>15-sonli umumiy o'rta ta'lim maktabi<br>8-B sinf o'quvchisi</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3>Manzil</h3>
+                    <p>Xorazim viloyati, Xiva shahri<br>Shihlar mahallasi</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-birthday-cake"></i>
+                    </div>
+                    <h3>Tug'ilgan sana</h3>
+                    <p>06/06/2012</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3>Ustozlarim</h3>
+                    <p>IT: Baltayev Rustambek<br>Maktab: Matchanova Nuquljon</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Favorites Section - FULLY REDESIGNED -->
+    <section id="favorites" class="section dark">
+        <div class="container">
+            <h2 class="section-title">Sevimli Fanlarim</h2>
+            <div class="favorites-showcase">
+                <!-- 3D Rotating Cards -->
+                <div class="scene">
+                    <div class="card-3d">
+                        <div class="card-3d-face card-3d-front math-bg">
+                            <div class="card-3d-icon"><i class="fas fa-calculator"></i></div>
+                            <h3>Matematika</h3>
+                            <div class="card-3d-stats">
+                                <div class="stat-item">
+                                    <span class="stat-label">Bilim</span>
+                                    <span class="stat-value">77%</span>
+                                </div>
+                                <div class="progress-3d">
+                                    <div class="progress-3d-fill" style="width: 77%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-3d-face card-3d-back math-bg">
+                            <h3>📐 Raqamlar shohi</h3>
+                            <p>Algebra, geometriya va mantiqiy masalalarni yechishda 8/8</p>
+                            <div class="back-stats">🏆 77%</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="scene">
+                    <div class="card-3d">
+                        <div class="card-3d-face card-3d-front physics-bg">
+                            <div class="card-3d-icon"><i class="fas fa-atom"></i></div>
+                            <h3>Fizika</h3>
+                            <div class="card-3d-stats">
+                                <div class="stat-item">
+                                    <span class="stat-label">Bilim</span>
+                                    <span class="stat-value">45%</span>
+                                </div>
+                                <div class="progress-3d">
+                                    <div class="progress-3d-fill" style="width: 45%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-3d-face card-3d-back physics-bg">
+                            <h3>⚛️ Tabiat sirlari</h3>
+                            <p>Mexanika va elektr zanjirlarini tushunaman</p>
+                            <div class="back-stats">🏆 45%</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="scene">
+                    <div class="card-3d">
+                        <div class="card-3d-face card-3d-front english-bg">
+                            <div class="card-3d-icon"><i class="fas fa-language"></i></div>
+                            <h3>Ingliz tili</h3>
+                            <div class="card-3d-stats">
+                                <div class="stat-item">
+                                    <span class="stat-label">Bilim</span>
+                                    <span class="stat-value">50%</span>
+                                </div>
+                                <div class="progress-3d">
+                                    <div class="progress-3d-fill" style="width: 50%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-3d-face card-3d-back english-bg">
+                            <h3>🌍 Global til</h3>
+                            <p>Reading, writing va speaking — B1 daraja</p>
+                            <div class="back-stats">🏆 50%</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="scene">
+                    <div class="card-3d">
+                        <div class="card-3d-face card-3d-front informatics-bg">
+                            <div class="card-3d-icon"><i class="fas fa-laptop-code"></i></div>
+                            <h3>Informatika</h3>
+                            <div class="card-3d-stats">
+                                <div class="stat-item">
+                                    <span class="stat-label">Bilim</span>
+                                    <span class="stat-value">80%</span>
+                                </div>
+                                <div class="progress-3d">
+                                    <div class="progress-3d-fill" style="width: 80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-3d-face card-3d-back informatics-bg">
+                            <h3>💻 Kelajak kodi</h3>
+                            <p>Frontend asoslari: HTML, CSS, JS va Bootstrap</p>
+                            <div class="back-stats">🏆 80%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+         
+           
+    </section> 
+      <!-- Achievement Badges -->
+ <section id="favorit" class="section">
+             <h1 class="section-title">Kelajakdagi maqsadim!</h1>
+            <div class="achievement-row">
+                <div class="badge-item">
+                    <i class="fas fa-star"></i>
+                    <span>Matematika<br>o'rta darajada</span>
+                </div>
+                <div class="badge-item">
+                    <i class="fas fa-flask"></i>
+                    <span>Fizika<br>Laborant</span>
+                </div>
+                <div class="badge-item">
+                    <i class="fas fa-globe"></i>
+                    <span>Ingliz tili<br>IELTS 8.5</span>
+                </div>
+                <div class="badge-item">
+                    <i class="fas fa-code"></i>
+                    <span>Web<br>Dasturchi</span>
+                </div>
+            </div>
+        </div>
+ </section>
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title">Biladigan dasturlarim</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <i class="fab fa-html5 html"></i>
+                        <span>HTML5</span>
+                    </div>
+                    <div class="skill-progress">
+                        <div class="progress" style="width: 90%"></div>
+                    </div>
+                    <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <i class="fab fa-css3-alt css"></i>
+                        <span>CSS3</span>
+                    </div>
+                    <div class="skill-progress">
+                        <div class="progress" style="width: 35%"></div>
+                    </div>
+                    <span class="skill-percent">35%</span>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <i class="fab fa-js js"></i>
+                        <span>JavaScript</span>
+                    </div>
+                    <div class="skill-progress">
+                        <div class="progress" style="width: 77%"></div>
+                    </div>
+                    <span class="skill-percent">77%</span>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <i class="fab fa-bootstrap bootstrap"></i>
+                        <span>Bootstrap</span>
+                    </div>
+                    <div class="skill-progress">
+                        <div class="progress" style="width: 90%"></div>
+                    </div>
+                    <span class="skill-percent">90%</span>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <i class="fab fa-css3 tailwind"></i>
+                        <span>Tailwind CSS</span>
+                    </div>
+                    <div class="skill-progress">
+                        <div class="progress" style="width: 52%"></div>
+                    </div>
+                    <span class="skill-percent">52%</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Games Section -->
+    <section id="games" class="section dark">
+        <div class="container">
+            <h2 class="section-title">Interaktiv O'yinlar</h2>
+            <div class="games-tabs">
+                <button class="tab-btn active" onclick="openTab('calculator')">
+                    <i class="fas fa-calculator"></i> Kalkulyator
+                </button>
+                <button class="tab-btn" onclick="openTab('tic-tac-toe')">
+                    <i class="fas fa-times"></i> X va 0
+                </button>
+                <button class="tab-btn" onclick="openTab('guess-number')">
+                    <i class="fas fa-question"></i> Sonni Top
+                </button>
+            </div>
+
+            <!-- Calculator Tab -->
+            <div id="calculator" class="tab-content active">
+                <div class="calculator-game">
+                    <div class="calc-display" id="calcDisplay">0</div>
+                    <div class="calc-buttons">
+                        <button class="calc-btn operator" onclick="clearCalc()">C</button>
+                        <button class="calc-btn operator" onclick="backspace()">⌫</button>
+                        <button class="calc-btn operator" onclick="appendToCalc('%')">%</button>
+                        <button class="calc-btn operator" onclick="appendToCalc('/')">÷</button>
+                        
+                        <button class="calc-btn" onclick="appendToCalc('7')">7</button>
+                        <button class="calc-btn" onclick="appendToCalc('8')">8</button>
+                        <button class="calc-btn" onclick="appendToCalc('9')">9</button>
+                        <button class="calc-btn operator" onclick="appendToCalc('*')">×</button>
+                        
+                        <button class="calc-btn" onclick="appendToCalc('4')">4</button>
+                        <button class="calc-btn" onclick="appendToCalc('5')">5</button>
+                        <button class="calc-btn" onclick="appendToCalc('6')">6</button>
+                        <button class="calc-btn operator" onclick="appendToCalc('-')">-</button>
+                        
+                        <button class="calc-btn" onclick="appendToCalc('1')">1</button>
+                        <button class="calc-btn" onclick="appendToCalc('2')">2</button>
+                        <button class="calc-btn" onclick="appendToCalc('3')">3</button>
+                        <button class="calc-btn operator" onclick="appendToCalc('+')">+</button>
+                        
+                        <button class="calc-btn zero" onclick="appendToCalc('0')">0</button>
+                        <button class="calc-btn" onclick="appendToCalc('.')">.</button>
+                        <button class="calc-btn equals" onclick="calculate()">=</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tic Tac Toe Tab -->
+            <div id="tic-tac-toe" class="tab-content">
+                <div class="tic-tac-toe-game">
+                    <div class="game-status" id="gameStatus">X ning navbati</div>
+                    <div class="board" id="board">
+                        <div class="cell" onclick="makeMove(0)"></div>
+                        <div class="cell" onclick="makeMove(1)"></div>
+                        <div class="cell" onclick="makeMove(2)"></div>
+                        <div class="cell" onclick="makeMove(3)"></div>
+                        <div class="cell" onclick="makeMove(4)"></div>
+                        <div class="cell" onclick="makeMove(5)"></div>
+                        <div class="cell" onclick="makeMove(6)"></div>
+                        <div class="cell" onclick="makeMove(7)"></div>
+                        <div class="cell" onclick="makeMove(8)"></div>
+                    </div>
+                    <div class="game-controls">
+                        <button class="btn-game" onclick="resetGame()">
+                            <i class="fas fa-redo"></i> Yangilash
+                        </button>
+                        <button class="btn-game" onclick="showStats()">
+                            <i class="fas fa-chart-bar"></i> Statistika
+                        </button>
+                    </div>
+                    <div class="stats" id="stats">
+                        <p>X g'alaba: <span id="xWins">0</span></p>
+                        <p>0 g'alaba: <span id="oWins">0</span></p>
+                        <p>Durrang: <span id="draws">0</span></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Guess Number Tab -->
+            <div id="guess-number" class="tab-content">
+                <div class="guess-game">
+                    <h3>Sonni Top O'yini</h3>
+                    <p>1 dan 10 gacha son o'yladim. Topishga harakat qiling!</p>
+                    <div class="guess-input">
+                        <input type="number" id="guessInput" min="1" max="10" placeholder="Son kiriting">
+                        <button class="btn-guess" onclick="checkGuess()">Tekshirish</button>
+                    </div>
+                    <div class="result" id="guessResult"></div>
+                    <div class="guess-info">
+                        <p>Urinishlar: <span id="guessAttempts">0</span></p>
+                        <p>Qolgan urinish: <span id="remainingAttempts">10</span></p>
+                        <p>Oldingi taxmin: <span id="previousGuess">-</span></p>
+                    </div>
+                    <button class="btn-new-game" onclick="startNewGame()">
+                        <i class="fas fa-play"></i> Yangi O'yin
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Bog'lanish</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-school"></i>
+                        <div>
+                            <h4>O'quv Muassasasi</h4>
+                            <p>15-sonli umumiy o'rta ta'lim maktabi</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Manzil</h4>
+                            <p>Xiva shahri, Shihlar mahallasi</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p id="email">student@15maktab.edu.uz</p>
+                            <button class="btn-copy" onclick="copyEmail()">
+                                <i class="fas fa-copy"></i> Nusxalash
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="messageForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Ismingiz" required>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Emailingiz" required>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea id="message" placeholder="Xabaringiz..." rows="4" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-submit">
+                            <i class="fas fa-paper-plane"></i> Xabarni Yuborish
+                        </button>
+                    </form>
+                </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-code"></i> PORTFOLIO
+                </div>
+                <div class="footer-links">
+                    <a href="https://github.com/Matniyazova63" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://t.me/Gulyor_87" target="_blank"><i class="fab fa-telegram"></i></a>
+                    <a href="https://www.instagram.com/jamshidnovna__" target="_blank"><i class="fab fa-instagram"></i></a>
+                </div>
+                <p class="footer-text">
+                    &copy; 2024 8-sinf dasturchisi. Barcha huquqlar himoyalangan.
+                </p>
+            </div>
+        </div>
+    </footer> 
+
+
+
+  
+
+    <!-- Fireworks Container -->
+    <div id="fireworks"></div>
+
+    <!-- Audio Elements -->
+    <audio id="clickSound" src="https://assets.mixkit.co/sfx/preview/mixkit-select-click-1109.mp3"></audio>
+    <audio id="winSound" src="https://assets.mixkit.co/sfx/preview/mixkit-winning-chimes-2015.mp3"></audio>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
